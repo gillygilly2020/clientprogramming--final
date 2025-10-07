@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Shop | Gilly's shoes</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="media/favicon.png">
+        <link href='http://fonts.googleapis.com/css?family=Crafty+Girls' rel='stylesheet' type='text/css'>
+        <link href="css/product.css" rel="stylesheet" type="text/css"/>
+        <script src="js/app.js" type="module"></script>
+
+    </head>
+    <body>
+        <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- brand logo (text for now) -->
+            <a href="index.html" class="brand-logo">Gilly's Shoes</a>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Toggle menu">
+                ☰
+            </button>
+
+            <!-- Nav links -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="shop.html">Shop</a></li>
+            </ul>
+            </div>
+        </nav>
+        </header>
+        <h1>Customize Your Product</h1>        
+
+        <form id="form-product" action="checkout.html">
+            <div class="form-fields">        
+                <h2>shoe Options</h2>
+                <div class="container">
+                    <!-- div for dropdown selections -->
+                    <div id="selects-div" class="container-item"> 
+                </div>
+                    <!-- div for image of shoes -->
+                    <div id="product-div" class="container-item">   
+                        <img id="shoe-image" src="media/Air-force-one-black.png" alt="empty image placeholder">
+                    </div> 
+                </div>
+            </div>
+            <input id="submit-btn" type="submit" value="Checkout" disabled>
+        </form> 
+    </body>
+</html>

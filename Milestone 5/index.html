@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home | Gilly's Shoes</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <!-- Your Styles -->
+    <link href="css/product.css" rel="stylesheet" type="text/css"/>
+    <script src="vendor/modernizr/modernizr-custom.js"></script>
+    <script>
+      
+      
+      if (!Modernizr.es6array || !Modernizr.generators || !Modernizr.es6math || !Modernizr.arrow || !Modernizr.es6number || !Modernizr.es6object || !Modernizr.es6collections || !Modernizr.promises || !Modernizr.es6string)
+      {
+        window.location.replace('unsupported.html');
+      } 
+      else
+      {
+        let script = document.createElement('script');
+        script.type = 'module';
+        script.src = './js/App.js';
+        document.head.appendChild(script);
+      }
+
+
+
+    </script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <div class="nav-container">
+          <a href="index.html" class="brand-logo">Gilly's Shoes</a>
+
+          <!-- Hamburger toggle -->
+          <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+
+          <!-- Nav links -->
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="shop.html">Shop</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" style="background-image: url('media/trainersbackground2.jpg');">
+        <div class="hero-content">
+          <h2>Welcome – Browse our wares!</h2>
+          <a href="shop.html" class="btn">Shop Now</a>
+        </div>
+      </section>
+
+      <!-- Info Section -->
+      <section class="info">
+        <div class="container center">
+          <h3>Why Gilly’s Shoes?</h3>
+          <p>
+            At Gilly's Shoes, we don't just sell trainers – we sell confidence.
+            Every pair is hand-picked for comfort, style, and durability,
+            so you can look good and feel even better.
+          </p>
+        </div>
+        <div>
+          <br>
+          <h2> whats new with us?</h2>
+          <p>
+              At Gilly’s Shoes, we’re always on the move—bringing fresh energy, new styles, and better experiences straight to your feet. Here’s the latest buzz from our world that you won’t want to miss.
+
+              First up, we’ve just launched our brand-new Bold & Bright Collection—think chunky soles, eye-popping colors, and playful details designed to turn heads wherever you go. Whether you’re into neon greens, electric blues, or classic reds with a twist, these trainers are made for standing out without sacrificing comfort. Perfect if you’re tired of the same old, same old.
+
+              On top of that, we’ve been working hard behind the scenes to improve your shopping experience. Our website now features an updated size guide with detailed tips and videos, so you can find your perfect fit without second guessing. Plus, our checkout process is smoother and faster, making it easier than ever to grab your next pair of Gilly’s and get back to living your best life.
+
+              We’re also excited to announce a new partnership with some amazing local artists who are helping us create exclusive designs and limited-edition prints. It’s all about blending style with creativity and supporting the communities we love. Keep an eye on our socials because these special drops will be limited—and trust us, you’ll want in.
+
+              Finally, we’re ramping up our sustainability efforts. More of our trainers now feature eco-friendly materials without compromising on style or durability. From recycled soles to organic fabrics, we’re stepping up to help protect the planet, one trainer at a time.
+
+              So that’s the latest from us. Fresh styles, smoother shopping, cool collaborations, and a greener footprint. Stay tuned—there’s always something new at Gilly’s Shoes.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+      <div class="container">
+        <p class="center-align">© 2025 Gilly's Shoes</p>
+      </div>
+    </footer>
+  </body>
+</html>
